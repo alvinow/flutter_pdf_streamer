@@ -1,0 +1,37 @@
+name: flutter_pdf_streamer
+description: A self-contained Flutter Web component for PDF viewing with embedded html_core engine. Ready for pub.dev distribution.
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.0
+
+  # JavaScript Interop for html_core communication
+  js: ^0.6.7
+
+  # Material Design
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets for the component
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/docs/
+    - assets/html_core/
+    - assets/html_core/js/
+    - assets/html_core/assets/

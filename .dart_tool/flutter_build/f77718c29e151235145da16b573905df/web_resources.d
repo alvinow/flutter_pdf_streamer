@@ -1,0 +1,1 @@
+ build\\web\\manifest.json:  C:\\projects\\nodejs\\src\\pdf_streamer\\component\\flutter_pdf_streamer\\web\\index.html C:\\projects\\nodejs\\src\\pdf_streamer\\component\\flutter_pdf_streamer\\web\\manifest.json
